@@ -9,4 +9,39 @@ Google, LLC es una compañía principal subsidiaria de la multinacional estadoun
 ### Tipos de servicios en la nube
 
 Google brinda varios tipos de servicios en la nube, entre ellos tenemos:
-* 
+* Desarrolla apps y experiencias nuevas con mayor rapidez
+Evita depender de un solo proveedor y acelera el desarrollo gracias al compromiso de Google Cloud con el código abierto, el uso de múltiples nubes y las nubes híbridas.
+* Permite que se tomen decisiones más inteligentes en tu organización
+Dales acceso a los miembros de tu equipo a las estadísticas empresariales con el aprendizaje automático y los análisis avanzados de Google Cloud.
+* Transforma la manera en que te conectas y colaboras
+Reimagina cómo te conectas en persona y de manera remota con apps integradas de videollamadas, correo electrónico, chat y colaboración en documentos.
+* Invierte y compila en la nube con confianza
+Protege tus datos con servicios de seguridad avanzada, ahorra dinero con precios innovadores y ejecuta apps en la nube más ecológica de la industria.
+
+### Caracteristicas
+* **Ventajas de Google Cloud**: Motivos por los que los negocios nos eligen.
+* **Múltiples nubes**: Ejecuta tus apps donde sea que las necesites.
+* **Confianza y seguridad**: Protege tus datos y haz que cumplan con la normativa aplicable.
+* **Infraestructura global**: Realiza compilaciones en la misma infraestructura que usa Google.
+* **Análisis de datos**: Usa la plataforma de datos líder para tomar decisiones más inteligentes.
+* **Nube abierta**: Escala con tecnología abierta y flexible.
+* **Sustentabilidad** Trabaja en la nube más ecológica de la industria.
+* **Informes de analistas**: Consulta la clasificación de Google Cloud.
+* **Historias de clientes**: Descubre cómo las empresas usan Google Cloud.
+* **Blog de Google Cloud**: Lee las historias y actualizaciones más recientes sobre los productos.
+
+### Productos
+* **Compute Engine**: Máquinas virtuales que se ejecutan en el centro de datos de Google.
+* **Cloud Storage**: Almacenamiento de objetos seguro, duradero y escalable.
+* **SDK de Cloud**: Herramientas de línea de comandos y bibliotecas para Google Cloud.
+* **Cloud SQL** Servicios de bases de datos relacionales para MySQL, PostgreSQL y SQL Server.
+* **Google Kubernetes Engine**: Entorno administrado para ejecutar apps en contenedores.
+* **BigQuery**: Almacén de datos para estadísticas y agilidad empresarial.
+* **Cloud CDN**: Red de distribución de contenidos para entregar contenido web y de video.
+* **Dataflow**: Estadísticas de transmisión para procesamiento por lotes y de transmisiones.
+* **Operations**: Paquete de herramientas de supervisión, registro y rendimiento de aplicaciones.
+* **Cloud Run**: Entorno completamente administrado para ejecutar apps en contenedores.
+* **Anthos**: Plataforma para modernizar las apps existentes y compilar apps nuevas.
+
+## Amazon
+
