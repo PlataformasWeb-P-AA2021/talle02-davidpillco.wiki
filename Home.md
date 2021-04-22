@@ -55,16 +55,16 @@ Amazon, Inc. es una compañía estadounidense de comercio electrónico y servici
 
 * **Publicidad y marketing:** Rentabilidad para las cargas de trabajo con latencias de milisegundos y el análisis a escala de petabytes.
 * **Servicios Financieros:** Menos costo. Más resistencia. Explore las soluciones de AWS para los mercados de capitales, los pagos, los seguros y la banca.
-* **Tecnología para videojuegos: ** Cree juegos excepcionales desde el punto de vista informático en todos los géneros y plataformas.
-* **Salud y ciencias biológicas: ** Desde el laboratorio hasta la habitación de los pacientes, innove con mayor rapidez para mejorar resultados para los pacientes y reducir los costos.
-* **Telecomunicaciones: ** Cree el mundo conectado del mañana, hoy. Acelere la innovación, la escala y la agilidad con las soluciones de telecomunicaciones de AWS.
+* **Tecnología para videojuegos:** Cree juegos excepcionales desde el punto de vista informático en todos los géneros y plataformas.
+* **Salud y ciencias biológicas:** Desde el laboratorio hasta la habitación de los pacientes, innove con mayor rapidez para mejorar resultados para los pacientes y reducir los costos.
+* **Telecomunicaciones:** Cree el mundo conectado del mañana, hoy. Acelere la innovación, la escala y la agilidad con las soluciones de telecomunicaciones de AWS.
 
 ### Productos
-* **Amazon EC2** : Servidores virtuales en la nube
-*** Amazon Simple Storage **: Servidores virtuales en la nube.
-* **Amazon Aurora ** Base de datos relacional administrada de alto rendimiento.
-* **Amazon DynamoDB ** Base de datos NoSQL administrada
-* **Amazon Lightsail ** Lanzar y administrar servidores privados virtuales
+* **Amazon EC2**:Servidores virtuales en la nube.
+* **Amazon Simple Storage**: Servidores virtuales en la nube.
+* **Amazon Aurora**: Base de datos relacional administrada de alto rendimiento.
+* **Amazon DynamoDB**: Base de datos NoSQL administrada
+* **Amazon Lightsail**: Lanzar y administrar servidores privados virtuales
 
 ## Bibliografía
 * Amazon. (2021). Servicios en la nube. Obtenido de https://aws.amazon.com/es/
