@@ -60,11 +60,11 @@ Amazon, Inc. es una compañía estadounidense de comercio electrónico y servici
 * **Telecomunicaciones: ** Cree el mundo conectado del mañana, hoy. Acelere la innovación, la escala y la agilidad con las soluciones de telecomunicaciones de AWS.
 
 ### Productos
-*** Amazon EC2**: Servidores virtuales en la nube
-*** Amazon Simple Storage**: Servidores virtuales en la nube.
-* **Amazon Aurora** Base de datos relacional administrada de alto rendimiento.
-* **Amazon DynamoDB** Base de datos NoSQL administrada
-* **Amazon Lightsail** Lanzar y administrar servidores privados virtuales
+* **Amazon EC2** : Servidores virtuales en la nube
+*** Amazon Simple Storage **: Servidores virtuales en la nube.
+* **Amazon Aurora ** Base de datos relacional administrada de alto rendimiento.
+* **Amazon DynamoDB ** Base de datos NoSQL administrada
+* **Amazon Lightsail ** Lanzar y administrar servidores privados virtuales
 
 ## Bibliografía
 * Amazon. (2021). Servicios en la nube. Obtenido de https://aws.amazon.com/es/
