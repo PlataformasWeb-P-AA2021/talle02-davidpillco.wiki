@@ -67,6 +67,9 @@ Amazon, Inc. es una compañía estadounidense de comercio electrónico y servici
 * **Amazon Lightsail** Lanzar y administrar servidores privados virtuales
 
 ## Bibliografía
-* 
+* Amazon. (2021). Servicios en la nube. Obtenido de https://aws.amazon.com/es/
+* Google Cloud. (2021). Google. Obtenido de https://cloud.google.com/
+
+
 
 
